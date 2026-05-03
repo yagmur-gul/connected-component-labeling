@@ -1,0 +1,21 @@
+# Compiled executables
+ccl
+*.exe
+*.out
+
+# Object files
+*.o
+*.obj
+
+# Output / runtime files
+output.txt
+output.ppm
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
